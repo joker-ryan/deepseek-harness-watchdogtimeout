@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="wdShieldFill" x1="10" y1="6" x2="26" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39a893"/>
+      <stop offset="1" stop-color="#12736a"/>
+    </linearGradient>
+  </defs>
+  <rect x="3.5" y="3.5" width="29" height="29" rx="8.5" fill="#12736a" fill-opacity="0.12"/>
+  <path d="M18 6.4 27.4 10.2v7.1c0 6.5-4 10.5-9.4 12.6-5.4-2.1-9.4-6.1-9.4-12.6v-7.1z" fill="url(#wdShieldFill)"/>
+  <path d="M18 12.6v5.6l4 2.6" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

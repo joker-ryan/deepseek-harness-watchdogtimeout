@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Watchdog timeout settings",
+    "description": "Per-model first-token and stream-idle deadlines for model requests, edited on a sidebar page that lists every override and shows which deadline each model uses. Tool execution and your own reading time are not counted, and an expired request fails with the retryable TIMEOUT code so the existing retry policy handles it. Off by default; enabling it intercepts model requests.",
+    "detail": "docs/DETAIL.md"
+  }
+}

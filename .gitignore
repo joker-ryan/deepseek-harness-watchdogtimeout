@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Scratch space used while developing or verifying the bundle
+.tmp/
+tmp/
+*.tgz
+
+# Local packaging output
+dist/
+build/
+
+# Verification artefacts: captures, traces and logs from a local run.
+# These can contain a desktop's windows, account names and paths.
+*.log
+*.png
+!docs/**/*.png
+*.webm
+*.trace.zip
+playwright-report/
+test-results/
+
+# Secrets and machine-local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+.secret/
+.secrets/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

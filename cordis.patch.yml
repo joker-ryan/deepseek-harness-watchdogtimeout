@@ -1,0 +1,5 @@
+# Bundle patch. It inserts one row; the same id keys the Client page registration
+# and the Settings form this row's Config is edited through.
+- insert:
+    - id: watchdog-timeout
+      name: dsh-watchdog-timeout
