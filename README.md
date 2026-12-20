@@ -3,6 +3,8 @@
 First-token and stream-idle deadlines for DeepSeek Harness model requests, with
 per-provider and per-model overrides.
 
+**Repository:** <https://github.com/joker-ryan/deepseek-harness-watchdogtimeout>
+
 The page lives in the left sidebar as **Watchdog timeout settings**. It lists the
 deadlines each model actually uses, so a model with an override is visible
 instead of hidden behind a selector.

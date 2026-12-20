@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Per-provider and per-model first-token and stream-idle deadlines for DeepSeek Harness model requests, with a settings page that shows what each model actually uses.",
+  "homepage": "https://github.com/joker-ryan/deepseek-harness-watchdogtimeout",
   "license": "MIT",
   "icon": "./icon.svg",
   "keywords": [
